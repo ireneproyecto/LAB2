@@ -1,0 +1,26 @@
+/*SIRVE PARA SELECCIONAR UN ELEMTO CON ESE ID, DANDO UNA FUENTE ARIAL PARA EL TEXTO*/
+#menu {
+    font-family: Arial;
+}
+
+#menu p { /*SELECCIOINA ESOS PARRAFOS*/
+    margin:0px;/*ELIMINA EL MARGEN EXTERNO*/
+    padding:0px;/*ELIMINA EL ESPACIO INTERNO*/
+}
+
+#menu a {
+    display: block;/*SIRVE PARA QUE EL ENLACE OCUPE TODA LA LINIA*/
+    padding: 3px;/*ESPACIO INTERNO*/
+    width: 160px;/*ANCHO DEL ENLACE*/
+    background-color: #22c003;/*COLOR DE FONDO*/
+    border-bottom: 1px solid #661a1a;/*COLOR DE LA LINIA INFERIOR*/
+    text-align:center;/*CENTRA EL TEXTO*/
+}
+
+#menuhorizontal li{/*SELECCIONA CDA ELEMENTO DE LA LISTA*/
+    float: left;/*LOS ALINIA HORIZONTALMENTE DE ISQUIERDA A DERECHA*/
+}
+
+#menuhorizontal a {/*SELECCIONA LOS ENLACES a*/
+    background-color: #336699 ;/*DA COLOR DE FONDO, AZUL*/
+}

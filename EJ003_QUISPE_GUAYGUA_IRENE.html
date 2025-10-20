@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PROBLEMA</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div id="banner">
+        Banner
+    </div>
+
+    <!-- Menú -->
+    <div id="menu">
+        <a href="#" onclick="mostrar('inicio')">Inicio</a>
+        <a href="#" onclick="mostrar('servicios')">Servicios</a>
+        <a href="#" onclick="mostrar('contacto')">Contacto</a>
+    </div>
+
+    <!-- Contenido principal -->
+    <div id="contenido">
+        Cambia según el menú
+    </div>
+
+    <script>
+        function mostrar(seccion) {
+            const contenido = document.getElementById('contenido');
+            if (seccion === 'inicio') contenido.innerHTML = 'Bienvenido a Inicio';
+            if (seccion === 'servicios') contenido.innerHTML = 'Aquí están nuestros servicios';
+            if (seccion === 'contacto') contenido.innerHTML = 'Formulario de contacto';
+        }
+    </script>
+</body>
+</html>
